@@ -1,0 +1,1880 @@
+{
+  "version": "2.0.0",
+  "theme": {
+    "id": "02_sakura_cream",
+    "name": "Sakura Cream",
+    "bg": 5,
+    "ink": "#fff8e9",
+    "wash": "#ffe7eb",
+    "trim": "#cb7186",
+    "accent": "#963c59",
+    "text": "#482337",
+    "hover": "#ffd1df",
+    "pressed": "#fcc6c8",
+    "disabled": "#e6d5d9",
+    "radius": 18
+  },
+  "units": "1x pixels. Multiply insets by scale. LTRB.",
+  "assets": {
+    "dialogue.normal": {
+      "component": "dialogue",
+      "state": "normal",
+      "type": "nine_slice",
+      "size": [
+        640,
+        192
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        22,
+        36,
+        22
+      ],
+      "svg": "svg/sh_02_sakura_cream_dialogue_normal.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_dialogue_normal_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_dialogue_normal_2x.png"
+      }
+    },
+    "nameplate.normal": {
+      "component": "nameplate",
+      "state": "normal",
+      "type": "nine_slice",
+      "size": [
+        240,
+        56
+      ],
+      "minimum_size": [
+        66,
+        56
+      ],
+      "slice_ltrb": [
+        32,
+        27,
+        32,
+        27
+      ],
+      "text_padding_ltrb": [
+        36,
+        11,
+        36,
+        11
+      ],
+      "svg": "svg/sh_02_sakura_cream_nameplate_normal.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_nameplate_normal_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_nameplate_normal_2x.png"
+      }
+    },
+    "choice.normal": {
+      "component": "choice",
+      "state": "normal",
+      "type": "nine_slice",
+      "size": [
+        480,
+        64
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        12,
+        36,
+        12
+      ],
+      "svg": "svg/sh_02_sakura_cream_choice_normal.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_choice_normal_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_choice_normal_2x.png"
+      }
+    },
+    "choice.hover": {
+      "component": "choice",
+      "state": "hover",
+      "type": "nine_slice",
+      "size": [
+        480,
+        64
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        12,
+        36,
+        12
+      ],
+      "svg": "svg/sh_02_sakura_cream_choice_hover.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_choice_hover_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_choice_hover_2x.png"
+      }
+    },
+    "choice.pressed": {
+      "component": "choice",
+      "state": "pressed",
+      "type": "nine_slice",
+      "size": [
+        480,
+        64
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        12,
+        36,
+        12
+      ],
+      "svg": "svg/sh_02_sakura_cream_choice_pressed.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_choice_pressed_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_choice_pressed_2x.png"
+      }
+    },
+    "choice.disabled": {
+      "component": "choice",
+      "state": "disabled",
+      "type": "nine_slice",
+      "size": [
+        480,
+        64
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        12,
+        36,
+        12
+      ],
+      "svg": "svg/sh_02_sakura_cream_choice_disabled.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_choice_disabled_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_choice_disabled_2x.png"
+      }
+    },
+    "menu.normal": {
+      "component": "menu",
+      "state": "normal",
+      "type": "nine_slice",
+      "size": [
+        300,
+        64
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        12,
+        36,
+        12
+      ],
+      "svg": "svg/sh_02_sakura_cream_menu_normal.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_menu_normal_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_menu_normal_2x.png"
+      }
+    },
+    "menu.hover": {
+      "component": "menu",
+      "state": "hover",
+      "type": "nine_slice",
+      "size": [
+        300,
+        64
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        12,
+        36,
+        12
+      ],
+      "svg": "svg/sh_02_sakura_cream_menu_hover.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_menu_hover_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_menu_hover_2x.png"
+      }
+    },
+    "menu.pressed": {
+      "component": "menu",
+      "state": "pressed",
+      "type": "nine_slice",
+      "size": [
+        300,
+        64
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        12,
+        36,
+        12
+      ],
+      "svg": "svg/sh_02_sakura_cream_menu_pressed.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_menu_pressed_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_menu_pressed_2x.png"
+      }
+    },
+    "menu.disabled": {
+      "component": "menu",
+      "state": "disabled",
+      "type": "nine_slice",
+      "size": [
+        300,
+        64
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        12,
+        36,
+        12
+      ],
+      "svg": "svg/sh_02_sakura_cream_menu_disabled.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_menu_disabled_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_menu_disabled_2x.png"
+      }
+    },
+    "quick.normal": {
+      "component": "quick",
+      "state": "normal",
+      "type": "nine_slice",
+      "size": [
+        112,
+        40
+      ],
+      "minimum_size": [
+        66,
+        40
+      ],
+      "slice_ltrb": [
+        32,
+        19,
+        32,
+        19
+      ],
+      "text_padding_ltrb": [
+        22,
+        8,
+        22,
+        8
+      ],
+      "svg": "svg/sh_02_sakura_cream_quick_normal.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_quick_normal_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_quick_normal_2x.png"
+      }
+    },
+    "quick.hover": {
+      "component": "quick",
+      "state": "hover",
+      "type": "nine_slice",
+      "size": [
+        112,
+        40
+      ],
+      "minimum_size": [
+        66,
+        40
+      ],
+      "slice_ltrb": [
+        32,
+        19,
+        32,
+        19
+      ],
+      "text_padding_ltrb": [
+        22,
+        8,
+        22,
+        8
+      ],
+      "svg": "svg/sh_02_sakura_cream_quick_hover.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_quick_hover_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_quick_hover_2x.png"
+      }
+    },
+    "quick.pressed": {
+      "component": "quick",
+      "state": "pressed",
+      "type": "nine_slice",
+      "size": [
+        112,
+        40
+      ],
+      "minimum_size": [
+        66,
+        40
+      ],
+      "slice_ltrb": [
+        32,
+        19,
+        32,
+        19
+      ],
+      "text_padding_ltrb": [
+        22,
+        8,
+        22,
+        8
+      ],
+      "svg": "svg/sh_02_sakura_cream_quick_pressed.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_quick_pressed_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_quick_pressed_2x.png"
+      }
+    },
+    "quick.disabled": {
+      "component": "quick",
+      "state": "disabled",
+      "type": "nine_slice",
+      "size": [
+        112,
+        40
+      ],
+      "minimum_size": [
+        66,
+        40
+      ],
+      "slice_ltrb": [
+        32,
+        19,
+        32,
+        19
+      ],
+      "text_padding_ltrb": [
+        22,
+        8,
+        22,
+        8
+      ],
+      "svg": "svg/sh_02_sakura_cream_quick_disabled.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_quick_disabled_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_quick_disabled_2x.png"
+      }
+    },
+    "window.normal": {
+      "component": "window",
+      "state": "normal",
+      "type": "nine_slice",
+      "size": [
+        480,
+        320
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        22,
+        36,
+        22
+      ],
+      "svg": "svg/sh_02_sakura_cream_window_normal.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_window_normal_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_window_normal_2x.png"
+      }
+    },
+    "save_slot.normal": {
+      "component": "save_slot",
+      "state": "normal",
+      "type": "nine_slice",
+      "size": [
+        300,
+        180
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        22,
+        36,
+        22
+      ],
+      "svg": "svg/sh_02_sakura_cream_save_slot_normal.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_save_slot_normal_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_save_slot_normal_2x.png"
+      }
+    },
+    "save_slot.hover": {
+      "component": "save_slot",
+      "state": "hover",
+      "type": "nine_slice",
+      "size": [
+        300,
+        180
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        22,
+        36,
+        22
+      ],
+      "svg": "svg/sh_02_sakura_cream_save_slot_hover.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_save_slot_hover_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_save_slot_hover_2x.png"
+      }
+    },
+    "save_slot.pressed": {
+      "component": "save_slot",
+      "state": "pressed",
+      "type": "nine_slice",
+      "size": [
+        300,
+        180
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        22,
+        36,
+        22
+      ],
+      "svg": "svg/sh_02_sakura_cream_save_slot_pressed.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_save_slot_pressed_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_save_slot_pressed_2x.png"
+      }
+    },
+    "save_slot.disabled": {
+      "component": "save_slot",
+      "state": "disabled",
+      "type": "nine_slice",
+      "size": [
+        300,
+        180
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        22,
+        36,
+        22
+      ],
+      "svg": "svg/sh_02_sakura_cream_save_slot_disabled.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_save_slot_disabled_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_save_slot_disabled_2x.png"
+      }
+    },
+    "tab.normal": {
+      "component": "tab",
+      "state": "normal",
+      "type": "nine_slice",
+      "size": [
+        160,
+        48
+      ],
+      "minimum_size": [
+        66,
+        48
+      ],
+      "slice_ltrb": [
+        32,
+        23,
+        32,
+        23
+      ],
+      "text_padding_ltrb": [
+        32,
+        9,
+        32,
+        9
+      ],
+      "svg": "svg/sh_02_sakura_cream_tab_normal.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_tab_normal_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_tab_normal_2x.png"
+      }
+    },
+    "tab.hover": {
+      "component": "tab",
+      "state": "hover",
+      "type": "nine_slice",
+      "size": [
+        160,
+        48
+      ],
+      "minimum_size": [
+        66,
+        48
+      ],
+      "slice_ltrb": [
+        32,
+        23,
+        32,
+        23
+      ],
+      "text_padding_ltrb": [
+        32,
+        9,
+        32,
+        9
+      ],
+      "svg": "svg/sh_02_sakura_cream_tab_hover.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_tab_hover_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_tab_hover_2x.png"
+      }
+    },
+    "tab.pressed": {
+      "component": "tab",
+      "state": "pressed",
+      "type": "nine_slice",
+      "size": [
+        160,
+        48
+      ],
+      "minimum_size": [
+        66,
+        48
+      ],
+      "slice_ltrb": [
+        32,
+        23,
+        32,
+        23
+      ],
+      "text_padding_ltrb": [
+        32,
+        9,
+        32,
+        9
+      ],
+      "svg": "svg/sh_02_sakura_cream_tab_pressed.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_tab_pressed_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_tab_pressed_2x.png"
+      }
+    },
+    "tab.disabled": {
+      "component": "tab",
+      "state": "disabled",
+      "type": "nine_slice",
+      "size": [
+        160,
+        48
+      ],
+      "minimum_size": [
+        66,
+        48
+      ],
+      "slice_ltrb": [
+        32,
+        23,
+        32,
+        23
+      ],
+      "text_padding_ltrb": [
+        32,
+        9,
+        32,
+        9
+      ],
+      "svg": "svg/sh_02_sakura_cream_tab_disabled.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_tab_disabled_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_tab_disabled_2x.png"
+      }
+    },
+    "chapter.normal": {
+      "component": "chapter",
+      "state": "normal",
+      "type": "nine_slice",
+      "size": [
+        360,
+        128
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        22,
+        36,
+        22
+      ],
+      "svg": "svg/sh_02_sakura_cream_chapter_normal.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_chapter_normal_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_chapter_normal_2x.png"
+      }
+    },
+    "chapter.hover": {
+      "component": "chapter",
+      "state": "hover",
+      "type": "nine_slice",
+      "size": [
+        360,
+        128
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        22,
+        36,
+        22
+      ],
+      "svg": "svg/sh_02_sakura_cream_chapter_hover.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_chapter_hover_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_chapter_hover_2x.png"
+      }
+    },
+    "chapter.pressed": {
+      "component": "chapter",
+      "state": "pressed",
+      "type": "nine_slice",
+      "size": [
+        360,
+        128
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        22,
+        36,
+        22
+      ],
+      "svg": "svg/sh_02_sakura_cream_chapter_pressed.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_chapter_pressed_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_chapter_pressed_2x.png"
+      }
+    },
+    "chapter.disabled": {
+      "component": "chapter",
+      "state": "disabled",
+      "type": "nine_slice",
+      "size": [
+        360,
+        128
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        22,
+        36,
+        22
+      ],
+      "svg": "svg/sh_02_sakura_cream_chapter_disabled.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_chapter_disabled_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_chapter_disabled_2x.png"
+      }
+    },
+    "history.normal": {
+      "component": "history",
+      "state": "normal",
+      "type": "nine_slice",
+      "size": [
+        600,
+        112
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        22,
+        36,
+        22
+      ],
+      "svg": "svg/sh_02_sakura_cream_history_normal.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_history_normal_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_history_normal_2x.png"
+      }
+    },
+    "tooltip.normal": {
+      "component": "tooltip",
+      "state": "normal",
+      "type": "nine_slice",
+      "size": [
+        280,
+        80
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        16,
+        36,
+        16
+      ],
+      "svg": "svg/sh_02_sakura_cream_tooltip_normal.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_tooltip_normal_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_tooltip_normal_2x.png"
+      }
+    },
+    "confirm.normal": {
+      "component": "confirm",
+      "state": "normal",
+      "type": "nine_slice",
+      "size": [
+        480,
+        240
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        22,
+        36,
+        22
+      ],
+      "svg": "svg/sh_02_sakura_cream_confirm_normal.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_confirm_normal_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_confirm_normal_2x.png"
+      }
+    },
+    "toast.normal": {
+      "component": "toast",
+      "state": "normal",
+      "type": "nine_slice",
+      "size": [
+        320,
+        64
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        12,
+        36,
+        12
+      ],
+      "svg": "svg/sh_02_sakura_cream_toast_normal.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_toast_normal_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_toast_normal_2x.png"
+      }
+    },
+    "cg_frame.normal": {
+      "component": "cg_frame",
+      "state": "normal",
+      "type": "nine_slice",
+      "size": [
+        320,
+        200
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        22,
+        36,
+        22
+      ],
+      "svg": "svg/sh_02_sakura_cream_cg_frame_normal.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_cg_frame_normal_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_cg_frame_normal_2x.png"
+      }
+    },
+    "cg_frame.hover": {
+      "component": "cg_frame",
+      "state": "hover",
+      "type": "nine_slice",
+      "size": [
+        320,
+        200
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        22,
+        36,
+        22
+      ],
+      "svg": "svg/sh_02_sakura_cream_cg_frame_hover.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_cg_frame_hover_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_cg_frame_hover_2x.png"
+      }
+    },
+    "cg_frame.pressed": {
+      "component": "cg_frame",
+      "state": "pressed",
+      "type": "nine_slice",
+      "size": [
+        320,
+        200
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        22,
+        36,
+        22
+      ],
+      "svg": "svg/sh_02_sakura_cream_cg_frame_pressed.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_cg_frame_pressed_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_cg_frame_pressed_2x.png"
+      }
+    },
+    "cg_frame.disabled": {
+      "component": "cg_frame",
+      "state": "disabled",
+      "type": "nine_slice",
+      "size": [
+        320,
+        200
+      ],
+      "minimum_size": [
+        66,
+        62
+      ],
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        22,
+        36,
+        22
+      ],
+      "svg": "svg/sh_02_sakura_cream_cg_frame_disabled.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_cg_frame_disabled_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_cg_frame_disabled_2x.png"
+      }
+    },
+    "slider_track.normal": {
+      "component": "slider_track",
+      "state": "normal",
+      "type": "nine_slice",
+      "size": [
+        240,
+        24
+      ],
+      "minimum_size": [
+        66,
+        24
+      ],
+      "slice_ltrb": [
+        32,
+        11,
+        32,
+        11
+      ],
+      "text_padding_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "svg": "svg/sh_02_sakura_cream_slider_track_normal.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_slider_track_normal_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_slider_track_normal_2x.png"
+      }
+    },
+    "slider_fill.normal": {
+      "component": "slider_fill",
+      "state": "normal",
+      "type": "nine_slice",
+      "size": [
+        240,
+        24
+      ],
+      "minimum_size": [
+        66,
+        24
+      ],
+      "slice_ltrb": [
+        32,
+        11,
+        32,
+        11
+      ],
+      "text_padding_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "svg": "svg/sh_02_sakura_cream_slider_fill_normal.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_slider_fill_normal_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_slider_fill_normal_2x.png"
+      }
+    },
+    "slider_thumb.normal": {
+      "component": "slider_thumb",
+      "state": "normal",
+      "type": "fixed",
+      "size": [
+        32,
+        40
+      ],
+      "minimum_size": [
+        32,
+        40
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_padding_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "svg": "svg/sh_02_sakura_cream_slider_thumb_normal.svg",
+      "files": {
+        "1": "png/1x/fixed/sh_02_sakura_cream_slider_thumb_normal_1x.png",
+        "2": "png/2x/fixed/sh_02_sakura_cream_slider_thumb_normal_2x.png"
+      }
+    },
+    "checkbox.normal": {
+      "component": "checkbox",
+      "state": "normal",
+      "type": "nine_slice",
+      "size": [
+        32,
+        32
+      ],
+      "minimum_size": [
+        32,
+        32
+      ],
+      "slice_ltrb": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "text_padding_ltrb": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "svg": "svg/sh_02_sakura_cream_checkbox_normal.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_checkbox_normal_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_checkbox_normal_2x.png"
+      }
+    },
+    "checkbox.hover": {
+      "component": "checkbox",
+      "state": "hover",
+      "type": "nine_slice",
+      "size": [
+        32,
+        32
+      ],
+      "minimum_size": [
+        32,
+        32
+      ],
+      "slice_ltrb": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "text_padding_ltrb": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "svg": "svg/sh_02_sakura_cream_checkbox_hover.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_checkbox_hover_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_checkbox_hover_2x.png"
+      }
+    },
+    "checkbox.pressed": {
+      "component": "checkbox",
+      "state": "pressed",
+      "type": "nine_slice",
+      "size": [
+        32,
+        32
+      ],
+      "minimum_size": [
+        32,
+        32
+      ],
+      "slice_ltrb": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "text_padding_ltrb": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "svg": "svg/sh_02_sakura_cream_checkbox_pressed.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_checkbox_pressed_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_checkbox_pressed_2x.png"
+      }
+    },
+    "checkbox.disabled": {
+      "component": "checkbox",
+      "state": "disabled",
+      "type": "nine_slice",
+      "size": [
+        32,
+        32
+      ],
+      "minimum_size": [
+        32,
+        32
+      ],
+      "slice_ltrb": [
+        15,
+        15,
+        15,
+        15
+      ],
+      "text_padding_ltrb": [
+        6,
+        6,
+        6,
+        6
+      ],
+      "svg": "svg/sh_02_sakura_cream_checkbox_disabled.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_checkbox_disabled_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_checkbox_disabled_2x.png"
+      }
+    },
+    "check.normal": {
+      "component": "check",
+      "state": "normal",
+      "type": "fixed",
+      "size": [
+        32,
+        32
+      ],
+      "minimum_size": [
+        32,
+        32
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_padding_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "svg": "svg/sh_02_sakura_cream_check_normal.svg",
+      "files": {
+        "1": "png/1x/fixed/sh_02_sakura_cream_check_normal_1x.png",
+        "2": "png/2x/fixed/sh_02_sakura_cream_check_normal_2x.png"
+      }
+    },
+    "lock.normal": {
+      "component": "lock",
+      "state": "normal",
+      "type": "fixed",
+      "size": [
+        32,
+        32
+      ],
+      "minimum_size": [
+        32,
+        32
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_padding_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "svg": "svg/sh_02_sakura_cream_lock_normal.svg",
+      "files": {
+        "1": "png/1x/fixed/sh_02_sakura_cream_lock_normal_1x.png",
+        "2": "png/2x/fixed/sh_02_sakura_cream_lock_normal_2x.png"
+      }
+    },
+    "bookmark.normal": {
+      "component": "bookmark",
+      "state": "normal",
+      "type": "fixed",
+      "size": [
+        32,
+        48
+      ],
+      "minimum_size": [
+        32,
+        48
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_padding_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "svg": "svg/sh_02_sakura_cream_bookmark_normal.svg",
+      "files": {
+        "1": "png/1x/fixed/sh_02_sakura_cream_bookmark_normal_1x.png",
+        "2": "png/2x/fixed/sh_02_sakura_cream_bookmark_normal_2x.png"
+      }
+    },
+    "close.normal": {
+      "component": "close",
+      "state": "normal",
+      "type": "fixed",
+      "size": [
+        32,
+        32
+      ],
+      "minimum_size": [
+        32,
+        32
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_padding_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "svg": "svg/sh_02_sakura_cream_close_normal.svg",
+      "files": {
+        "1": "png/1x/fixed/sh_02_sakura_cream_close_normal_1x.png",
+        "2": "png/2x/fixed/sh_02_sakura_cream_close_normal_2x.png"
+      }
+    },
+    "arrow_left.normal": {
+      "component": "arrow_left",
+      "state": "normal",
+      "type": "fixed",
+      "size": [
+        32,
+        32
+      ],
+      "minimum_size": [
+        32,
+        32
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_padding_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "svg": "svg/sh_02_sakura_cream_arrow_left_normal.svg",
+      "files": {
+        "1": "png/1x/fixed/sh_02_sakura_cream_arrow_left_normal_1x.png",
+        "2": "png/2x/fixed/sh_02_sakura_cream_arrow_left_normal_2x.png"
+      }
+    },
+    "arrow_right.normal": {
+      "component": "arrow_right",
+      "state": "normal",
+      "type": "fixed",
+      "size": [
+        32,
+        32
+      ],
+      "minimum_size": [
+        32,
+        32
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_padding_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "svg": "svg/sh_02_sakura_cream_arrow_right_normal.svg",
+      "files": {
+        "1": "png/1x/fixed/sh_02_sakura_cream_arrow_right_normal_1x.png",
+        "2": "png/2x/fixed/sh_02_sakura_cream_arrow_right_normal_2x.png"
+      }
+    },
+    "auto.normal": {
+      "component": "auto",
+      "state": "normal",
+      "type": "fixed",
+      "size": [
+        32,
+        32
+      ],
+      "minimum_size": [
+        32,
+        32
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_padding_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "svg": "svg/sh_02_sakura_cream_auto_normal.svg",
+      "files": {
+        "1": "png/1x/fixed/sh_02_sakura_cream_auto_normal_1x.png",
+        "2": "png/2x/fixed/sh_02_sakura_cream_auto_normal_2x.png"
+      }
+    },
+    "skip.normal": {
+      "component": "skip",
+      "state": "normal",
+      "type": "fixed",
+      "size": [
+        32,
+        32
+      ],
+      "minimum_size": [
+        32,
+        32
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_padding_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "svg": "svg/sh_02_sakura_cream_skip_normal.svg",
+      "files": {
+        "1": "png/1x/fixed/sh_02_sakura_cream_skip_normal_1x.png",
+        "2": "png/2x/fixed/sh_02_sakura_cream_skip_normal_2x.png"
+      }
+    },
+    "save.normal": {
+      "component": "save",
+      "state": "normal",
+      "type": "fixed",
+      "size": [
+        32,
+        32
+      ],
+      "minimum_size": [
+        32,
+        32
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_padding_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "svg": "svg/sh_02_sakura_cream_save_normal.svg",
+      "files": {
+        "1": "png/1x/fixed/sh_02_sakura_cream_save_normal_1x.png",
+        "2": "png/2x/fixed/sh_02_sakura_cream_save_normal_2x.png"
+      }
+    },
+    "load.normal": {
+      "component": "load",
+      "state": "normal",
+      "type": "fixed",
+      "size": [
+        32,
+        32
+      ],
+      "minimum_size": [
+        32,
+        32
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_padding_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "svg": "svg/sh_02_sakura_cream_load_normal.svg",
+      "files": {
+        "1": "png/1x/fixed/sh_02_sakura_cream_load_normal_1x.png",
+        "2": "png/2x/fixed/sh_02_sakura_cream_load_normal_2x.png"
+      }
+    },
+    "history_icon.normal": {
+      "component": "history_icon",
+      "state": "normal",
+      "type": "fixed",
+      "size": [
+        32,
+        32
+      ],
+      "minimum_size": [
+        32,
+        32
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_padding_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "svg": "svg/sh_02_sakura_cream_history_icon_normal.svg",
+      "files": {
+        "1": "png/1x/fixed/sh_02_sakura_cream_history_icon_normal_1x.png",
+        "2": "png/2x/fixed/sh_02_sakura_cream_history_icon_normal_2x.png"
+      }
+    },
+    "settings.normal": {
+      "component": "settings",
+      "state": "normal",
+      "type": "fixed",
+      "size": [
+        32,
+        32
+      ],
+      "minimum_size": [
+        32,
+        32
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_padding_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "svg": "svg/sh_02_sakura_cream_settings_normal.svg",
+      "files": {
+        "1": "png/1x/fixed/sh_02_sakura_cream_settings_normal_1x.png",
+        "2": "png/2x/fixed/sh_02_sakura_cream_settings_normal_2x.png"
+      }
+    },
+    "continue.normal": {
+      "component": "continue",
+      "state": "normal",
+      "type": "fixed",
+      "size": [
+        32,
+        32
+      ],
+      "minimum_size": [
+        32,
+        32
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_padding_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "svg": "svg/sh_02_sakura_cream_continue_normal.svg",
+      "files": {
+        "1": "png/1x/fixed/sh_02_sakura_cream_continue_normal_1x.png",
+        "2": "png/2x/fixed/sh_02_sakura_cream_continue_normal_2x.png"
+      }
+    },
+    "ornament.normal": {
+      "component": "ornament",
+      "state": "normal",
+      "type": "fixed",
+      "size": [
+        160,
+        24
+      ],
+      "minimum_size": [
+        160,
+        24
+      ],
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_padding_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "svg": "svg/sh_02_sakura_cream_ornament_normal.svg",
+      "files": {
+        "1": "png/1x/fixed/sh_02_sakura_cream_ornament_normal_1x.png",
+        "2": "png/2x/fixed/sh_02_sakura_cream_ornament_normal_2x.png"
+      }
+    },
+    "toggle_track.normal": {
+      "component": "toggle_track",
+      "state": "normal",
+      "type": "nine_slice",
+      "size": [
+        72,
+        36
+      ],
+      "svg": "svg/sh_02_sakura_cream_toggle_track_normal.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_toggle_track_normal_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_toggle_track_normal_2x.png"
+      },
+      "slice_ltrb": [
+        32,
+        17,
+        32,
+        17
+      ],
+      "text_padding_ltrb": [
+        14,
+        7,
+        14,
+        7
+      ],
+      "minimum_size": [
+        66,
+        36
+      ]
+    },
+    "toggle_knob.normal": {
+      "component": "toggle_knob",
+      "state": "normal",
+      "type": "fixed",
+      "size": [
+        30,
+        30
+      ],
+      "svg": "svg/sh_02_sakura_cream_toggle_knob_normal.svg",
+      "files": {
+        "1": "png/1x/fixed/sh_02_sakura_cream_toggle_knob_normal_1x.png",
+        "2": "png/2x/fixed/sh_02_sakura_cream_toggle_knob_normal_2x.png"
+      },
+      "slice_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "text_padding_ltrb": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "minimum_size": [
+        30,
+        30
+      ]
+    },
+    "quickbar.normal": {
+      "component": "quickbar",
+      "state": "normal",
+      "type": "nine_slice",
+      "size": [
+        720,
+        62
+      ],
+      "svg": "svg/sh_02_sakura_cream_quickbar_normal.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_quickbar_normal_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_quickbar_normal_2x.png"
+      },
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        12,
+        36,
+        12
+      ],
+      "minimum_size": [
+        66,
+        62
+      ]
+    },
+    "chapter_title.normal": {
+      "component": "chapter_title",
+      "state": "normal",
+      "type": "nine_slice",
+      "size": [
+        500,
+        100
+      ],
+      "svg": "svg/sh_02_sakura_cream_chapter_title_normal.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_chapter_title_normal_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_chapter_title_normal_2x.png"
+      },
+      "slice_ltrb": [
+        32,
+        30,
+        32,
+        30
+      ],
+      "text_padding_ltrb": [
+        36,
+        20,
+        36,
+        20
+      ],
+      "minimum_size": [
+        66,
+        62
+      ]
+    },
+    "gallery_label.normal": {
+      "component": "gallery_label",
+      "state": "normal",
+      "type": "nine_slice",
+      "size": [
+        280,
+        54
+      ],
+      "svg": "svg/sh_02_sakura_cream_gallery_label_normal.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_gallery_label_normal_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_gallery_label_normal_2x.png"
+      },
+      "slice_ltrb": [
+        32,
+        26,
+        32,
+        26
+      ],
+      "text_padding_ltrb": [
+        36,
+        10,
+        36,
+        10
+      ],
+      "minimum_size": [
+        66,
+        54
+      ]
+    },
+    "skip_badge.normal": {
+      "component": "skip_badge",
+      "state": "normal",
+      "type": "nine_slice",
+      "size": [
+        92,
+        34
+      ],
+      "svg": "svg/sh_02_sakura_cream_skip_badge_normal.svg",
+      "files": {
+        "1": "png/1x/nine_slice/sh_02_sakura_cream_skip_badge_normal_1x.png",
+        "2": "png/2x/nine_slice/sh_02_sakura_cream_skip_badge_normal_2x.png"
+      },
+      "slice_ltrb": [
+        32,
+        16,
+        32,
+        16
+      ],
+      "text_padding_ltrb": [
+        18,
+        6,
+        18,
+        6
+      ],
+      "minimum_size": [
+        66,
+        34
+      ]
+    }
+  }
+}

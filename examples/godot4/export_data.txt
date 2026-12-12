@@ -1,0 +1,1 @@
+For exported builds, add *.json to the non-resource file filter. Include all resources. The F5 editor demo needs no export preset.

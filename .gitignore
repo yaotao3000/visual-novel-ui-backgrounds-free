@@ -1,0 +1,10 @@
+.DS_Store
+.godot/
+*.import
+*.uid
+*.rpyc
+cache/
+saves/
+log.txt
+traceback.txt
+errors.txt

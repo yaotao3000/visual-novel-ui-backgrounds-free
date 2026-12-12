@@ -1,0 +1,12 @@
+define config.name = "Afterword — Small Hours"
+define config.version = "2.0.0"
+define config.screen_width = 1280
+define config.screen_height = 720
+define config.save_directory = "small-hours-afterword-2-sample"
+define config.window_title = "Afterword / Small Hours"
+define config.has_sound = True
+define config.has_music = False
+define config.has_voice = False
+define config.default_text_cps = 35
+define config.history_length = 100
+define config.default_afm_enable = False

@@ -1,0 +1,408 @@
+{
+  "version": "2.0.0",
+  "skins": [
+    {
+      "id": "02_sakura_cream",
+      "name": "Sakura Cream",
+      "bg": 5,
+      "ink": "#fff8e9",
+      "wash": "#ffe7eb",
+      "trim": "#cb7186",
+      "accent": "#963c59",
+      "text": "#482337",
+      "hover": "#ffd1df",
+      "pressed": "#fcc6c8",
+      "disabled": "#e6d5d9",
+      "radius": 18,
+      "pair": 1
+    }
+  ],
+  "scenes": [
+    "bg-01-cafe-morning",
+    "bg-05-station-sakura"
+  ],
+  "audio": [
+    "open",
+    "type_neutral",
+    "hover",
+    "choose",
+    "page",
+    "save",
+    "chapter",
+    "back"
+  ],
+  "margins": {
+    "dialogue.normal": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "nameplate.normal": [
+      32,
+      27,
+      32,
+      27
+    ],
+    "choice.normal": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "choice.hover": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "choice.pressed": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "choice.disabled": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "menu.normal": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "menu.hover": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "menu.pressed": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "menu.disabled": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "quick.normal": [
+      32,
+      19,
+      32,
+      19
+    ],
+    "quick.hover": [
+      32,
+      19,
+      32,
+      19
+    ],
+    "quick.pressed": [
+      32,
+      19,
+      32,
+      19
+    ],
+    "quick.disabled": [
+      32,
+      19,
+      32,
+      19
+    ],
+    "window.normal": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "save_slot.normal": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "save_slot.hover": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "save_slot.pressed": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "save_slot.disabled": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "tab.normal": [
+      32,
+      23,
+      32,
+      23
+    ],
+    "tab.hover": [
+      32,
+      23,
+      32,
+      23
+    ],
+    "tab.pressed": [
+      32,
+      23,
+      32,
+      23
+    ],
+    "tab.disabled": [
+      32,
+      23,
+      32,
+      23
+    ],
+    "chapter.normal": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "chapter.hover": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "chapter.pressed": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "chapter.disabled": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "history.normal": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "tooltip.normal": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "confirm.normal": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "toast.normal": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "cg_frame.normal": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "cg_frame.hover": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "cg_frame.pressed": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "cg_frame.disabled": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "slider_track.normal": [
+      32,
+      11,
+      32,
+      11
+    ],
+    "slider_fill.normal": [
+      32,
+      11,
+      32,
+      11
+    ],
+    "slider_thumb.normal": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "checkbox.normal": [
+      15,
+      15,
+      15,
+      15
+    ],
+    "checkbox.hover": [
+      15,
+      15,
+      15,
+      15
+    ],
+    "checkbox.pressed": [
+      15,
+      15,
+      15,
+      15
+    ],
+    "checkbox.disabled": [
+      15,
+      15,
+      15,
+      15
+    ],
+    "check.normal": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lock.normal": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bookmark.normal": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "close.normal": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "arrow_left.normal": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "arrow_right.normal": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "auto.normal": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "skip.normal": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "save.normal": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "load.normal": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "history_icon.normal": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "settings.normal": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "continue.normal": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "ornament.normal": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "toggle_track.normal": [
+      32,
+      17,
+      32,
+      17
+    ],
+    "toggle_knob.normal": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "quickbar.normal": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "chapter_title.normal": [
+      32,
+      30,
+      32,
+      30
+    ],
+    "gallery_label.normal": [
+      32,
+      26,
+      32,
+      26
+    ],
+    "skip_badge.normal": [
+      32,
+      16,
+      32,
+      16
+    ]
+  }
+}
